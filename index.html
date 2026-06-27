@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Password Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Secure Password Generator</h1>
+
+        <p class="subtitle">
+            Generate strong and secure passwords instantly.
+        </p>
+
+        <div class="input-group">
+
+            <label for="length">Password Length</label>
+
+            <input
+                type="number"
+                id="length"
+                placeholder="Enter Password Length"
+                min="4"
+                max="30">
+
+        </div>
+
+        <div class="options">
+
+            <label>
+                <input type="checkbox" id="uppercase" checked>
+                Include Uppercase Letters
+            </label>
+
+            <label>
+                <input type="checkbox" id="lowercase" checked>
+                Include Lowercase Letters
+            </label>
+
+            <label>
+                <input type="checkbox" id="numbers" checked>
+                Include Numbers
+            </label>
+
+            <label>
+                <input type="checkbox" id="special" checked>
+                Include Special Characters
+            </label>
+
+        </div>
+
+        <button class="generate-btn" onclick="generatePassword()">
+            Generate Password
+        </button>
+
+        <div class="result-section">
+
+            <label class="result-title">
+                Generated Password
+            </label>
+
+            <div id="result" class="result-box"></div>
+
+        </div>
+
+        <div class="button-group">
+
+            <button class="copy-btn" onclick="copyPassword()">
+                Copy Password
+            </button>
+
+            <button class="show-btn" onclick="togglePassword()">
+                Show Password
+            </button>
+
+            <button class="clear-btn" onclick="clearAll()">
+                Clear
+            </button>
+
+        </div>
+
+        <p id="message"></p>
+
+        <footer>
+            Developed by Itidarshini
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
